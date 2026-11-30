@@ -6,8 +6,8 @@ for _ in range(n):
     x.append(int(pos))
     c.append(char)
 
-arr = [0] * 10002
-r = len(arr)
+r = 10000
+arr = [0] * (r+1)
 
 for i in range(n) :
     if c[i] == 'G' :
@@ -18,11 +18,11 @@ for i in range(n) :
 
 max_val = 0
 
-for j in range(1, r-k) :
+for j in range(r-k+1) :
     sum = 0
     for l in range(j, j+k+1) :
         sum += arr[l]
-        max_val = max(max_val, sum)
+    max_val = max(max_val, sum)
 
 print(max_val)
         
