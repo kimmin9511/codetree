@@ -6,7 +6,7 @@ arr = list(map(int, input().split()))
 INT_MAX = sys.maxsize
 ans = INT_MAX
 
-for i in range(10001) :
+for i in range(1, 10001) :
     Low = i
     High = i + k
 
