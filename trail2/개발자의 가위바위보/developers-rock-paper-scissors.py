@@ -3,11 +3,11 @@ moves = [tuple(map(int, input().split())) for _ in range(N)]
 a, b = zip(*moves)
 a, b = list(a), list(b)
 
-arr = [(3,2,1), (3,1,2), (1,2,3), (2,1,3)]
+arr = [(1,2,3), (2,1,3)]
 
 solve = []
 
-for i in range(4) :
+for i in range(2) :
     r, s, p = arr[i]
 
     x, y = [], []
