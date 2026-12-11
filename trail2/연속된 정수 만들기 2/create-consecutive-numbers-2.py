@@ -15,25 +15,5 @@ while True :
     else :
         cnt += 2
         break
-        # num1 = pos[1] - pos[0]
-        # num2 = pos[2] - pos[1]
-
-        # if num1 > num2 :
-        #     if num2 == 1 :
-        #         cnt += 2
-        #         break
-
-        #     elif num2 == 2 :
-        #         cnt += 2
-        #         break
-
-            
-            
-        # elif num1 < num2 :
-
-        # else :
-        #     cnt += 2
-        #     break
-        
 
 print(cnt)
