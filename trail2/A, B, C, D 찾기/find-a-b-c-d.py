@@ -2,18 +2,8 @@ arr = list(map(int, input().split()))
 
 arr.sort()
 
-a, b = arr[0], arr[1]
+a, b, c = arr[0], arr[1], arr[2]
 
-for i in range(2, 15) :
-    if arr[i] > a + b :
-        continue
+d = arr[-1] - a - b - c
 
-    c = arr[i]
-
-    d = arr[-1] - a - b - c
-
-    if a <= b and b <= c and c <= d :
-        print(a, b, c, d)
-        break
-
-    
+print(a, b, c, d)
