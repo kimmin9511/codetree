@@ -4,10 +4,9 @@ arr = list(map(int, input().split()))
 k = 0
 max_num = str(max(arr))
 
-for _ in max_num :
-    k += 1
+k = len(max_num)
 
-def flag_sort() :
+def radix_sort() :
     global k
     global arr
 
@@ -17,19 +16,19 @@ def flag_sort() :
         ]
 
         for i in range(n) :
-            digit = int((arr[i]//pow(10, pos))%10)
+            digit = (arr[i] // (10**pos)) % 10
             new_arr[digit].append(arr[i])
-
+        
         store_arr = []
-
         for j in range(10) :
-            for l in range(len(new_arr[j])) :
-                store_arr.append(new_arr[j][l])
+            if len(new_arr[j]) != 0 :
+                for l in range(len(new_arr[j])) :
+                    store_arr.append(new_arr[j][l])
 
         arr = store_arr
 
 
-flag_sort()
+radix_sort()
 
 for elem in arr :
     print(elem, end=" ")
